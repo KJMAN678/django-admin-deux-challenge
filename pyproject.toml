@@ -5,6 +5,8 @@ description = "Django Admin Deux Challenge"
 requires-python = ">=3.13,<3.14"
 readme = "README.md"
 dependencies = [
+    "djadmin-filters>=0.1.1",
+    "djadmin-formset>=0.1.2",
     "Django==5.2.8",
     "django-admin-deux==0.1.3",
 ]
